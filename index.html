@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AvtoIjara — Mashinalarni ijaraga olish</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+    <header>
+        <h2>🚗 AvtoIjara</h2>
+        <nav>
+            <a href="#home">Bosh sahifa</a>
+            <a href="#cars">Mashinalar</a>
+            <a href="#login">Kirish</a>
+            <a href="#contact">Murojaat uchun</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Qulay mashinani tez va oson ijaraga oling</h1>
+        <p>Shahar ichi, viloyatlararo safar va maxsus tadbirlar uchun tayyor avtomobillar.</p>
+        <input type="text" id="searchInput" placeholder="Mashina nomi, yili yoki narxini qidiring...">
+        <a href="#cars" class="btn">Mashinalarni ko'rish</a>
+    </section>
+
+    <section id="cars">
+        <h2>🚘 Mavjud mashinalar (12 ta)</h2>
+        <div class="container">
+
+            <div class="card car-card">
+                <div class="cover">
+                    <img src="images/cobalt.webp" alt="Chevrolet Cobalt">
+                </div>
+                <h3>Chevrolet Cobalt</h3>
+                <p>2024-yil • 350 000 so'm / kun</p>
+                <div class="card-buttons">
+                    <button type="button" class="rent-btn">Batafsil</button>
+                    <button type="button" class="book-btn">Ijaraga olish</button>
+                    <button type="button" class="like-btn" title="Sevimlilarga qo'shish">🤍</button>
+                </div>
+            </div>
+
+            <div class="card car-card">
+                <div class="cover">
+                 <img src="images/Kia K5.jpg" alt="Kia K5">   
+                </div>
+                <h3>Kia K5</h3>
+                <p>2023-yil • 750 000 so'm / kun</p>
+                <div class="card-buttons">
+                    <button type="button" class="rent-btn">Batafsil</button>
+                    <button type="button" class="book-btn">Ijaraga olish</button>
+                    <button type="button" class="like-btn" title="Sevimlilarga qo'shish">🤍</button>
+                </div>
+            </div>
+
+            <div class="card car-card">
+                <div class="cover">
+                    <img src="images/Hyundai Tucson.jpg" alt="Hyundai Tucson">
+                </div>
+                <h3>Hyundai Tucson</h3>
+                <p>2024-yil • 650 000 so'm / kun</p>
+                <div class="card-buttons">
+                    <button type="button" class="rent-btn">Batafsil</button>
+                    <button type="button" class="book-btn">Ijaraga olish</button>
+                    <button type="button" class="like-btn" title="Sevimlilarga qo'shish">🤍</button>
+                </div>
+            </div>
+
+            <div class="card car-card">
+                <div class="cover">
+                    <img src="images/Chevrolet Malibu 2.jpg" alt="Chevrolet Malibu 2">
+                </div>
+                <h3>Chevrolet Malibu 2</h3>
+                <p>2023-yil • 700 000 so'm / kun</p>
+                <div class="card-buttons">
+                    <button type="button" class="rent-btn">Batafsil</button>
+                    <button type="button" class="book-btn">Ijaraga olish</button>
+                    <button type="button" class="like-btn" title="Sevimlilarga qo'shish">🤍</button>
+                </div>
+            </div>
+
+            <div class="card car-card">
+                <div class="cover">
+                    <img src="images/Chevrolet Onix.jpg" alt="Chevrolet Onix">
+                </div>
+                <h3>Chevrolet Onix</h3>
+                <p>2024-yil • 400 000 so'm / kun</p>
+                <div class="card-buttons">
+                    <button type="button" class="rent-btn">Batafsil</button>
+                    <button type="button" class="book-btn">Ijaraga olish</button>
+                    <button type="button" class="like-btn" title="Sevimlilarga qo'shish">🤍</button>
+                </div>
+            </div>
+
+            <div class="card car-card">
+                <div class="cover">
+
+                <img src="images/Chevrolet Tracker.avif" alt="Chevrolet Tracker">    
+                </div>
+                <h3>Chevrolet Tracker</h3>
+                <p>2024-yil • 500 000 so'm / kun</p>
+                <div class="card-buttons">
+                    <button type="button" class="rent-btn">Batafsil</button>
+                    <button type="button" class="book-btn">Ijaraga olish</button>
+                    <button type="button" class="like-btn" title="Sevimlilarga qo'shish">🤍</button>
+                </div>
+            </div>
+
+            <div class="card car-card">
+                <div class="cover">
+                    <img src="images/BYD Song Plus.jpg" alt="BYD Song Plus">
+                </div>
+                <h3>BYD Song Plus</h3>
+                <p>2024-yil • 720 000 so'm / kun</p>
+                <div class="card-buttons">
+                    <button type="button" class="rent-btn">Batafsil</button>
+                    <button type="button" class="book-btn">Ijaraga olish</button>
+                    <button type="button" class="like-btn" title="Sevimlilarga qo'shish">🤍</button>
+                </div>
+            </div>
+
+            <div class="card car-card">
+                <div class="cover">
+                 <img src="images/BYD Chazor.jpg" alt="BYD Chazor">   
+                </div>
+                <h3>BYD Chazor</h3>
+                <p>2024-yil • 550 000 so'm / kun</p>
+                <div class="card-buttons">
+                    <button type="button" class="rent-btn">Batafsil</button>
+                    <button type="button" class="book-btn">Ijaraga olish</button>
+                    <button type="button" class="like-btn" title="Sevimlilarga qo'shish">🤍</button>
+                </div>
+            </div>
+
+            <div class="card car-card">
+                <div class="cover">
+                    <img src="images/Toyota Camry.jpg" alt="Toyota Camry">
+                </div>
+                <h3>Toyota Camry</h3>
+                <p>2023-yil • 800 000 so'm / kun</p>
+                <div class="card-buttons">
+                    <button type="button" class="rent-btn">Batafsil</button>
+                    <button type="button" class="book-btn">Ijaraga olish</button>
+                    <button type="button" class="like-btn" title="Sevimlilarga qo'shish">🤍</button>
+                </div>
+            </div>
+
+            <div class="card car-card">
+                <div class="cover">
+                    <img src="images/Kia Carnival.jpg" alt="Kia Carnival">
+                </div>
+                <h3>Kia Carnival</h3>
+                <p>2023-yil • 950 000 so'm / kun</p>
+                <div class="card-buttons">
+                    <button type="button" class="rent-btn">Batafsil</button>
+                    <button type="button" class="book-btn">Ijaraga olish</button>
+                    <button type="button" class="like-btn" title="Sevimlilarga qo'shish">🤍</button>
+                </div>
+            </div>
+
+            <div class="card car-card">
+                <div class="cover">
+                 <img src="images/Chevrolet Gentra.jpg" alt="Chevrolet Gentra">   
+                </div>
+                <h3>Chevrolet Gentra</h3>
+                <p>2023-yil • 320 000 so'm / kun</p>
+                <div class="card-buttons">
+                    <button type="button" class="rent-btn">Batafsil</button>
+                    <button type="button" class="book-btn">Ijaraga olish</button>
+                    <button type="button" class="like-btn" title="Sevimlilarga qo'shish">🤍</button>
+                </div>
+            </div>
+
+            <div class="card car-card">
+                <div class="cover">
+                    <img src="images/Hyundai Sonata.jpg" alt="Hyundai Sonata">
+                </div>
+                <h3>Hyundai Sonata</h3>
+                <p>2023-yil • 680 000 so'm / kun</p>
+                <div class="card-buttons">
+                    <button type="button" class="rent-btn">Batafsil</button>
+                    <button type="button" class="book-btn">Ijaraga olish</button>
+                    <button type="button" class="like-btn" title="Sevimlilarga qo'shish">🤍</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="login" class="login">
+        <h2>Mijoz kabinetiga kirish</h2>
+        <input type="text" id="loginInput" placeholder="Telefon yoki Pochta">
+        <input type="password" id="passInput" placeholder="Parol">
+        <button type="button" id="loginBtn">Kirish</button>
+        <p id="loginMessage" style="margin-top: 10px; font-weight: bold;"></p>
+    </section>
+
+    <!-- MUROJAAT UCHUN BO'LIMI -->
+    <section id="contact" class="contact-section">
+        <h2>📞 Murojaat uchun</h2>
+        <p>Savollaringiz bormi yoki mashina band qilmoqchimisiz? Biz bilan bog'laning:</p>
+        <div class="contact-cards">
+            <a href="tel:+998509900401" class="contact-item">
+                <span>📱 Telefon:</span>
+                <strong>+998 50 990 04 01</strong>
+            </a>
+            
+        </div>
+    </section>
+
+    <!-- 1-MODAL: BATAFSIL MA'LUMOT OYNASI -->
+    <div id="carModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2 id="modalCarTitle">Mashina nomi</h2>
+            <p id="modalCarSubtitle" style="color: gray; margin-bottom: 15px;">Yili • Narxi</p>
+
+            <div id="modalCarText" class="modal-desc">
+                Ma'lumotlar shu yerda chiqadi...
+            </div>
+
+            <div class="modal-pagination">
+                <button type="button" id="prevCarTabBtn">⬅ Oldingi bo'lim</button>
+                <span id="carTabIndicator">1 / 1</span>
+                <button type="button" id="nextCarTabBtn">Keyingi bo'lim ➡</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2-MODAL: IJARAGA OLISH (BRON QILISH) OYNASI -->
+    <div id="bookModal" class="modal">
+        <div class="modal-content">
+            <span class="close-book-btn">&times;</span>
+            <h2>📝 Mashinani ijaraga olish</h2>
+            <p id="bookCarName" style="color: #2563eb; font-weight: bold; margin: 8px 0 15px 0;">Tanlangan mashina</p>
+
+            <input type="text" id="clientName" class="modal-input" placeholder="Ismingizni kiriting">
+            <input type="text" id="clientPhone" class="modal-input" placeholder="Telefon raqamingiz (+998 ...)">
+            <input type="number" id="rentDays" class="modal-input" placeholder="Necha kunga olmoqchisiz? (masalan: 3)" min="1">
+
+            <button type="button" id="confirmBookBtn" class="confirm-btn">Buyurtmani tasdiqlash</button>
+            <p id="bookMessage" style="margin-top: 12px; font-weight: bold; text-align: center;"></p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 AvtoIjara | Tel: +998 90 880 13 09 | Barcha huquqlar himoyalangan</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
